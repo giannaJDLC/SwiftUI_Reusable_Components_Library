@@ -1,0 +1,24 @@
+//
+//  ContentView.swift
+//  SwiftUI_Resuable_Components_Library
+//
+//  Created by Gianna Jolibeth on 11/22/25.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundStyle(.tint)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    ContentView()
+}
