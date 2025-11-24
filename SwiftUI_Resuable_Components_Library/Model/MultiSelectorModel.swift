@@ -7,7 +7,7 @@
 
 import Foundation
 
-//Selectable
+//selection
 struct SelectableItem: Identifiable, Hashable {
     let id = UUID()
     let name: String
@@ -19,11 +19,4 @@ struct MultiSelectorDataSet: Identifiable, Hashable {
     let id = UUID()
     let name: String
     let items: [SelectableItem]
-
-    static func == (lhs: MultiSelectorDataSet, rhs: MultiSelectorDataSet) -> Bool {
-        lhs.id == rhs.id
-    }
-    func hash(into hasher: inout Hasher) {
-        hasher.combine(id)
-    }
 }

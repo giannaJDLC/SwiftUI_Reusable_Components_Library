@@ -32,8 +32,7 @@ struct ContentView: View {
         case .multiSelector:
             MultiSelectorShowcaseView().navigationTitle(componentType.displayName)
         case .pieChart:
-            Text("Detail View for Pie Chart")
-                .navigationTitle(componentType.displayName)
+            PieChartShowcaseView().navigationTitle(componentType.displayName)
         case .threeDBarChart:
             Text("Detail View for 3D Bar Chart")
                 .navigationTitle(componentType.displayName)
