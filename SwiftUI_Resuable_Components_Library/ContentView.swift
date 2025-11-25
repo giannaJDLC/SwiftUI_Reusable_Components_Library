@@ -34,8 +34,7 @@ struct ContentView: View {
         case .pieChart:
             PieChartShowcaseView().navigationTitle(componentType.displayName)
         case .threeDBarChart:
-            Text("Detail View for 3D Bar Chart")
-                .navigationTitle(componentType.displayName)
+            ThreeDBarChartShowcaseView().navigationTitle(componentType.displayName)
         case .swipeableCard:
             Text("Detail View for Swipeable Card")
                 .navigationTitle(componentType.displayName)

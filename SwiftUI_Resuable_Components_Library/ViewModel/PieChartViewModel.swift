@@ -26,7 +26,7 @@ class PieChartViewModel: ObservableObject {
         $selectedDataSet
             .sink { [weak self] newDataSet in
                 self?.loadChartData(from: newDataSet)
-                self?.title =  "Demo: " + newDataSet.name
+                self?.title = newDataSet.name
                 self?.subtitle = ""
             }
             .store(in: &cancellables)

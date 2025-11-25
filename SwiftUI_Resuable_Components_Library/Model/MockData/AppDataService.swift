@@ -8,7 +8,7 @@
 import SwiftUI
 
 class AppDataService {
-    //MULTI-SELECTOR DATA SET 
+    //MULTI-SELECTOR DATA SET
     static let multiSelectorDataSets: [MultiSelectorDataSet] = [
         MultiSelectorDataSet(name: "Fruits", items: [
             SelectableItem(name: "Apple"), SelectableItem(name: "Banana"), SelectableItem(name: "Orange"), SelectableItem(name: "Grape"), SelectableItem(name: "Strawberry")
@@ -34,6 +34,24 @@ class AppDataService {
                 PieChartSegment(name: "Q2", value: 180, color: .yellow),
                 PieChartSegment(name: "Q3", value: 90, color: .brown),
                 PieChartSegment(name: "Q4", value: 210, color: .cyan)
+            ])
+        ]
+    
+    //3D BAR CHART DATA SET
+    static let barChartDataSets: [BarChartDataSet] = [
+            BarChartDataSet(name: "Monthly Revenue", dataPoints: [
+                BarChartDataPoint(label: "Jan", value: 85, color: .blue),
+                BarChartDataPoint(label: "Feb", value: 120, color: .cyan),
+                BarChartDataPoint(label: "Mar", value: 95, color: .green),
+                BarChartDataPoint(label: "Apr", value: 150, color: .orange),
+                BarChartDataPoint(label: "May", value: 110, color: .red),
+                BarChartDataPoint(label: "Jun", value: 130, color: .purple)
+            ]),
+            BarChartDataSet(name: "Website Traffic", dataPoints: [
+                BarChartDataPoint(label: "Week 1", value: 250, color: .indigo),
+                BarChartDataPoint(label: "Week 2", value: 310, color: .pink),
+                BarChartDataPoint(label: "Week 3", value: 280, color: .teal),
+                BarChartDataPoint(label: "Week 4", value: 350, color: .mint)
             ])
         ]
 
