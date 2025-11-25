@@ -71,5 +71,18 @@ class AppDataService {
             ])
         ]
 
-
+    //POPUP SCENARIOS
+    static let popupScenarios: [PopupScenario] = [
+            PopupScenario(name: "Basic Feedback", popups: [
+                PopupMessage(title: "Success!", message: "Operation completed.", type: .success),
+                PopupMessage(title: "Error!", message: "Something failed.", type: .error, duration: 5.0),
+                PopupMessage(title: "Info", message: "Important update.", type: .info, duration: nil)
+            ]),
+            PopupScenario(name: "Specific Examples", popups: [
+                PopupMessage(title: "Warning!", message: "Low battery.", type: .warning, duration: 3.0),
+                PopupMessage(title: "New Feature", message: "Check out our latest update!", type: .info, duration: 4.0),
+                PopupMessage(title: "Account Frozen", message: "Please contact support immediately.", type: .error, duration: nil)
+            ])
+        ]
+    
 }

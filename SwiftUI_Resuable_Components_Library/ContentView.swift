@@ -38,8 +38,7 @@ struct ContentView: View {
         case .swipeableCard:
            SwipeableCardShowcaseView().navigationTitle(componentType.displayName)
         case .customPopup:
-            Text("Detail View for Custom Pop-up System")
-                .navigationTitle(componentType.displayName)
+            CustomPopupShowcaseView().navigationTitle(componentType.displayName)
         }
     }
 }
