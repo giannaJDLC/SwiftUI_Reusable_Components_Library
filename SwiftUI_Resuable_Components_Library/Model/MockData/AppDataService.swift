@@ -54,6 +54,22 @@ class AppDataService {
                 BarChartDataPoint(label: "Week 4", value: 350, color: .mint)
             ])
         ]
+    
+    //SWIPEABLE CARD DATA SET
+    static let swipeCardDataSets: [SwipeableCardDataSet] = [
+            SwipeableCardDataSet(name: "Destinations", cards: [
+                SwipeableCard(title: "Mountain Hike", description: "Explore breathtaking trails.", imageName: "mountain.2.fill"),
+                SwipeableCard(title: "Beach Retreat", description: "Relax by the ocean waves.", imageName: "beach.umbrella.fill"),
+                SwipeableCard(title: "City Break", description: "Discover urban adventures.", imageName: "building.2.fill"),
+                SwipeableCard(title: "Forest Camping", description: "Connect with nature.", imageName: "leaf.fill"),
+                SwipeableCard(title: "Desert Safari", description: "Adventure in the dunes.", imageName: "sun.max.fill")
+            ]),
+            SwipeableCardDataSet(name: "Fun Facts", cards: [
+                SwipeableCard(title: "Did You Know?", description: "Honey never spoils.", imageName: "lightbulb.fill"),
+                SwipeableCard(title: "Awesome Fact", description: "A group of owls is called a parliament.", imageName: "lightbulb.fill"),
+                SwipeableCard(title: "True Story", description: "The shortest war in history lasted 38 minutes.", imageName: "lightbulb.fill")
+            ])
+        ]
 
 
 }
