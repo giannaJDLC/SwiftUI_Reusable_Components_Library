@@ -18,11 +18,11 @@ struct SwipeableCardComponent: View {
         ZStack {
             RoundedRectangle(cornerRadius: 25)
                 .fill(color)
-                .shadow(radius: 5)
                 .overlay(
                         RoundedRectangle(cornerRadius: 20)
                             .stroke(Color.white.opacity(0.6), lineWidth: 2)
                     )
+                .shadow(radius: 5)
             
             VStack {
                 Image(systemName: card.imageName)
